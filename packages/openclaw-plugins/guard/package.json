@@ -28,6 +28,6 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "openclaw": "2026.11.6"
+    "openclaw": "2026.11.10"
   }
 }
